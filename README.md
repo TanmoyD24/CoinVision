@@ -67,7 +67,10 @@ The system displays step-by-step visualizations:
 - **Clustered color regions**  
 - **Segmented & labeled coins**  
 - **Final annotated image** with boundaries and labels  
-![alt text](image.png)
+## 🪙 Example Output
+
+![CoinVision Output](sample/image.png)
+
 
 ## 📊 Evaluation & Metrics
 
